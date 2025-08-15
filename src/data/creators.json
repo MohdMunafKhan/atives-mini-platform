@@ -1,0 +1,41 @@
+[
+  {
+    "id": 101,
+    "name": "Aarav Sharma",
+    "role": "Product Designer",
+    "avatar": "https://i.pravatar.cc/100?img=12",
+    "location": "Bhilai, IN",
+    "skills": ["UX", "UI", "Figma"],
+    "followers": 1280,
+    "portfolio": [
+      "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Priya Verma",
+    "role": "Photographer",
+    "avatar": "https://i.pravatar.cc/100?img=32",
+    "location": "Mumbai, IN",
+    "skills": ["Photography", "Lightroom", "Retouching"],
+    "followers": 980,
+    "portfolio": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200&auto=format&fit=crop"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Devika Singh",
+    "role": "Brand Designer",
+    "avatar": "https://i.pravatar.cc/100?img=5",
+    "location": "Delhi, IN",
+    "skills": ["Branding", "Logo", "Illustrator"],
+    "followers": 1560,
+    "portfolio": [
+      "https://images.unsplash.com/photo-1529336953121-4f3c7c9c3a48?q=80&w=1200&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1604328698692-f76ea9498e76?q=80&w=1200&auto=format&fit=crop"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": 11,
+    "title": "Logo Designer",
+    "company": "Creative Co",
+    "location": "Remote",
+    "type": "Freelance",
+    "posted": "2025-08-10",
+    "skills": ["Branding", "Illustrator", "Figma"]
+  },
+  {
+    "id": 12,
+    "title": "Product Designer",
+    "company": "Design Hub",
+    "location": "Mumbai",
+    "type": "Full-time",
+    "posted": "2025-08-12",
+    "skills": ["UX", "UI", "Prototyping"]
+  },
+  {
+    "id": 13,
+    "title": "Content Creator (Reels)",
+    "company": "Spark Media",
+    "location": "Bengaluru",
+    "type": "Part-time",
+    "posted": "2025-08-08",
+    "skills": ["Video Editing", "Premiere Pro", "Storyboarding"]
+  }
+]
